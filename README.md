@@ -4,7 +4,16 @@ C11 面向对象示例：Shape 基类 + Circle/Rect/Square 派生类，用手写
 
 ## 构建
 
+    make 
+    make all
+
+## 运行
+
     make run
+
+## 清理
+    make clean
+    make purge #清理全部
 
 ## 结构
 
