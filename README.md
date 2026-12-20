@@ -5,6 +5,7 @@ C11 面向对象示例：Shape 基类 + Circle/Rect/Square 派生类，用手写
 ## 构建
 
     make 
+    #或
     make all
 
 ## 运行
